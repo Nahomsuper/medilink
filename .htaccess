@@ -1,0 +1,12 @@
+Options -Indexes
+
+<FilesMatch "^(info\.txt|database\.sql|README\.md)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|includes)/ - [F,L]
+    RewriteRule ^database/(seed|ai_upgrade)\.php$ - [L]
+    RewriteRule ^database/ - [F,L]
+</IfModule>

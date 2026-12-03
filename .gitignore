@@ -1,0 +1,15 @@
+# Secrets
+config/ai.php
+
+# Git
+.git/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Runtime artifacts
+*.log
